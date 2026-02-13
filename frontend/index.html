@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>User Management System</h1>
+<p class="subtitle">CRUD Operations using REST API</p>
+
+<div class="grid-container">
+
+  <!-- GET -->
+  <div class="card">
+    <h2>GET Users</h2>
+    <input type="number" id="getUserId" placeholder="User ID (optional)">
+    <button class="btn get" onclick="getAllUsers()">Get All Users</button>
+    <button class="btn get" onclick="getUserById()">Get User By ID</button>
+  </div>
+
+  <!-- POST -->
+  <div class="card">
+    <h2>POST User</h2>
+    <input type="text" id="postName" placeholder="Name">
+    <input type="email" id="postEmail" placeholder="Email">
+    <button class="btn post" onclick="addUser()">Add User</button>
+  </div>
+
+  <!-- PUT -->
+  <div class="card">
+    <h2>PUT User</h2>
+    <input type="number" id="putId" placeholder="User ID">
+    <input type="text" id="putName" placeholder="Updated Name">
+    <input type="email" id="putEmail" placeholder="Updated Email">
+    <button class="btn put" onclick="updateUser()">Update User</button>
+  </div>
+
+  <!-- DELETE -->
+  <div class="card">
+    <h2>DELETE User</h2>
+    <input type="number" id="deleteId" placeholder="User ID">
+    <button class="btn delete" onclick="deleteUser()">Delete User</button>
+  </div>
+
+</div>
+
+<h2 class="response-title">API Response</h2>
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
